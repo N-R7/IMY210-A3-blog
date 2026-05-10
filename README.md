@@ -75,3 +75,5 @@ bun run preview
 Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
 
 Second commit update
+
+Final version ready for submission
