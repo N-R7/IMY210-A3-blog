@@ -1,0 +1,32 @@
+For this assignment, I built a blog website using NuxtJS for the frontend and Strapi as the backend. The frontend was used to 
+display the blog posts, while Strapi worked as a CMS where I could create and manage the posts. I learned how to connect the 
+frontend to an API and display dynamic content on the website.
+
+One of the main things I learned was how to use routing in Nuxt, especially dynamic routes for opening a single blog post. I 
+also learned how to fetch data from the Strapi API and use it in my pages. I was able to add features like filtering posts by 
+category and searching posts by title or author.
+
+There were a few challenges that I faced during the assignment. One challenge was getting Nuxt to display my pages correctly, 
+because at first the pages folder was in the wrong place and nothing showed. Another challenge was connecting to the Strapi API. At some point, the data was not loading because of incorrect API usage, and I had to fix how I fetched the data. I also had problems with npm and installation errors, especially with dependencies, which caused delays.
+
+Another issue I faced was with Docker. It was confusing at first to understand where to run the commands and how to build and 
+run containers for both Nuxt and Strapi. I also made a mistake with naming the Docker image, which caused an error when trying 
+to run it. After fixing that, I was able to run both applications successfully in containers.
+
+Using GitHub was also new for me. I had issues with Git not allowing me to commit because of missing configuration and nested 
+repositories inside my project. I had to remove the inner Git folder from Strapi and set my Git username and email before I 
+could continue. After that, I was able to create commits and push the project successfully.
+
+Overall, this assignment helped me understand full stack development better. I learned how frontend and backend work together, 
+how to fix errors, and how to use tools like Docker and GitHub. It was challenging at times, but I was able to solve the 
+problems and complete the project.
+
+GitHub repo: https://github.com/N-R7/IMY210-A3-blog
+
+Commands used:
+npm run dev  
+docker build -t nuxt-app .  
+docker run -p 3000:3000 nuxt-app  
+cd my-strapi  
+docker build -t strapi-app .  
+docker run -p 1337:1337 strapi-app  
